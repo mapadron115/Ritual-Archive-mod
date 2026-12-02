@@ -4,11 +4,11 @@
     "linuxLauncherVersion":  "0.1",
     "linuxLauncherUrl":  "https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher-linux-x64",
     "minecraft":  {
-                      "version":  "0.1.0+0a2c3ff2",
+                      "version":  "0.1.0+4a28348f",
                       "server":  "209.192.186.247:25678",
                       "fileName":  "ritualarchive-0.1.0-neoforge-1.21.1.jar",
                       "url":  "https://mapadron115.github.io/Ritual-Archive-mod/minecraft/ritualarchive-0.1.0-neoforge-1.21.1.jar",
-                      "sha256":  "0efccac0feb3407c28efedc7bf6a78e29786abcaa5200da8e6c890cb76ab17ff",
+                      "sha256":  "d3493accb03aeced0aba5cc760bb8686457e5473a3ad304094bb5615e023fa6f",
                       "extraMods":  [
                                         {
                                             "name":  "Twilight Forest",

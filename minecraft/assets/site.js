@@ -63,3 +63,28 @@
     run();
   });
 })();
+
+// In-game clips (technique pages): each shows its still until it nears the screen, then loads and loops its clip, and goes
+// back to the still once it's well off screen, so a long page holds only what's in view. Reduced motion: stills, a click plays.
+(function () {
+  var links = document.querySelectorAll('[data-clip]');
+  if (!links.length) return;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  Array.prototype.forEach.call(links, function (a) {
+    var img = a.querySelector('img');
+    a.setAttribute('data-still', img.getAttribute('src'));
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var playing = img.getAttribute('src') === a.getAttribute('data-clip');
+      img.setAttribute('src', a.getAttribute(playing ? 'data-still' : 'data-clip'));
+    });
+  });
+  if (still || !('IntersectionObserver' in window)) return;
+  var seen = new IntersectionObserver(function (items) {
+    items.forEach(function (it) {
+      var a = it.target, img = a.querySelector('img');
+      img.setAttribute('src', a.getAttribute(it.isIntersecting ? 'data-clip' : 'data-still'));
+    });
+  }, { rootMargin: '200px 0px' });
+  Array.prototype.forEach.call(links, function (a) { seen.observe(a); });
+})();

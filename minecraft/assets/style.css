@@ -120,6 +120,12 @@ dl.defs dd { margin: 0 0 .4em; color: var(--ink2); max-width: 74ch; }
 .v { border-bottom: 1px dotted var(--line2); }
 .unread { color: var(--red-deep); font-style: italic; }
 .ref-note { font-size: .86rem; color: var(--ink2); margin: .6em 0; max-width: 76ch; }
+.clips { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.clip { margin: 0; }
+.clip.wide { margin: 14px 0 0; }
+.clip a { display: block; background: var(--ink); border: 1px solid var(--line2); line-height: 0; cursor: pointer; }
+.clip img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.clip figcaption { font-size: .8rem; color: var(--ink2); padding: 5px 2px 0; }
 .domain-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); border: 1px solid var(--line2); background: var(--card2); margin: 10px 0; }
 .domain-facts div { padding: 7px 11px; border-right: 1px solid var(--line); }
 .domain-facts b { display: block; font: bold 1.02rem var(--serif); }
