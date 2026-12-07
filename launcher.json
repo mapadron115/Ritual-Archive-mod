@@ -191,6 +191,20 @@
                 "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
                 "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
                 "page": "https://modrinth.com/mod/playeranimator"
+            },
+            {
+                "name": "Cloth Config API",
+                "fileName": "cloth-config-15.0.140-neoforge.jar",
+                "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
+                "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+                "page": "https://modrinth.com/mod/cloth-config"
+            },
+            {
+                "name": "MezzConfig",
+                "fileName": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+                "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+                "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+                "page": "https://modrinth.com/mod/mezzconfig"
             }
         ],
         "neoforge": {
