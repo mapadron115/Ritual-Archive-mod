@@ -1,97 +1,216 @@
 {
-    "launcherVersion":  "0.3",
-    "launcherUrl":  "https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher.exe",
-    "linuxLauncherVersion":  "0.1",
-    "linuxLauncherUrl":  "https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher-linux-x64",
-    "minecraft":  {
-                      "version":  "0.1.0+e07079f7",
-                      "server":  "209.192.186.247:25678",
-                      "fileName":  "ritualarchive-0.1.0-neoforge-1.21.1.jar",
-                      "url":  "https://mapadron115.github.io/Ritual-Archive-mod/minecraft/ritualarchive-0.1.0-neoforge-1.21.1.jar",
-                      "sha256":  "a353c625d0e30f5dc19335182c52f04f42a43af2183e9aac9c46bcdf511bd895",
-                      "extraMods":  [
-                                        {
-                                            "name":  "Twilight Forest",
-                                            "fileName":  "twilightforest-1.21.1-4.8.3345-universal.jar",
-                                            "url":  "https://edge.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar",
-                                            "sha256":  "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
-                                            "page":  "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest"
-                                        },
-                                        {
-                                            "name":  "Simply Swords",
-                                            "fileName":  "simplyswords-neoforge-1.70.2-1.21.1.jar",
-                                            "url":  "https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar",
-                                            "sha256":  "5e75bd66ea489079d60c9c1ed98762550fbc0bee88cd7af399f17bbeb56608c3",
-                                            "page":  "https://modrinth.com/mod/simply-swords"
-                                        },
-                                        {
-                                            "name":  "Mowzie's Mobs",
-                                            "fileName":  "mowziesmobs-1.21.1-1.8.2.jar",
-                                            "url":  "https://cdn.modrinth.com/data/BFbX9xcm/versions/xgAXTl17/mowziesmobs-1.21.1-1.8.2.jar",
-                                            "sha256":  "b8e7e39fb6430326de7fbb193db56588ee8bd04d0054527924fe588f37131e4f",
-                                            "page":  "https://modrinth.com/mod/mowzies-mobs"
-                                        },
-                                        {
-                                            "name":  "GeckoLib",
-                                            "fileName":  "geckolib-neoforge-1.21.1-4.9.3.jar",
-                                            "url":  "https://cdn.modrinth.com/data/8BmcQJ2H/versions/Grwn5rUB/geckolib-neoforge-1.21.1-4.9.3.jar",
-                                            "sha256":  "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47",
-                                            "page":  "https://modrinth.com/mod/geckolib"
-                                        },
-                                        {
-                                            "name":  "Architectury API",
-                                            "fileName":  "architectury-13.0.11-neoforge.jar",
-                                            "url":  "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar",
-                                            "sha256":  "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
-                                            "page":  "https://modrinth.com/mod/architectury-api"
-                                        },
-                                        {
-                                            "name":  "Fzzy Config",
-                                            "fileName":  "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
-                                            "url":  "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
-                                            "sha256":  "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
-                                            "page":  "https://modrinth.com/mod/fzzy-config"
-                                        },
-                                        {
-                                            "name":  "Simply Tooltips",
-                                            "fileName":  "SimplyTooltips-neoforge-0.1.5.jar",
-                                            "url":  "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar",
-                                            "sha256":  "fdac367da1c5243ac5225f00f831b786817452ee9fa6a7f4acd99ec819b0f2b7",
-                                            "page":  "https://modrinth.com/mod/simply-tooltips"
-                                        },
-                                        {
-                                            "name":  "Kotlin for Forge",
-                                            "fileName":  "kotlinforforge-5.12.0-all.jar",
-                                            "url":  "https://edge.forgecdn.net/files/8335/665/kotlinforforge-5.12.0-all.jar",
-                                            "sha256":  "095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46",
-                                            "page":  "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge"
-                                        },
-                                        {
-                                            "name":  "Just Enough Items",
-                                            "fileName":  "jei-1.21.1-neoforge-19.44.0.401.jar",
-                                            "url":  "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Tbomhybz/jei-1.21.1-neoforge-19.44.0.401.jar",
-                                            "sha256":  "8491f902a3ff8a4170a2c4f64efbc0186b6665825f20daab4789cb5102c1ac9b",
-                                            "page":  "https://modrinth.com/mod/jei"
-                                        }
-                                    ],
-                      "neoforge":  {
-                                       "version":  "21.1.265",
-                                       "url":  "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-installer.jar",
-                                       "sha256":  "a547ccc30a80a675d1c61d04b55d10c45c39a86971e09731482c50a24399d1a2"
-                                   },
-                      "java":  {
-                                   "url":  "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_windows_hotspot_21.0.13_9.zip",
-                                   "sha256":  "2332c0b4cff6bed722da3567c91d5e47568bcba863fa4945d0a8d6fc76158628"
-                               },
-                      "javaLinux":  {
-                                   "url":  "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_linux_hotspot_21.0.13_9.tar.gz",
-                                   "sha256":  "a535a1df9c6284d9618872984e026ae0352d1f7e9e0605425c0e6114f47351dd"
-                               }
-                  },
-    "terraria":  {
-                     "version":  "0.4.1",
-                     "url":  "https://github.com/mapadron115/Ritual-Archive-mod/releases/download/v0.4.1/JJKTechniques.tmod",
-                     "sha256":  "725e9e67f809185188e8bd737de33354ea3499d396e3792cee74efa03da352b7",
-                     "workshopId":  ""
-                 }
+    "launcherVersion": "0.3",
+    "launcherUrl": "https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher.exe",
+    "linuxLauncherVersion": "0.1",
+    "linuxLauncherUrl": "https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher-linux-x64",
+    "minecraft": {
+        "version": "0.1.0+e07079f7",
+        "server": "209.192.186.247:25678",
+        "fileName": "ritualarchive-0.1.0-neoforge-1.21.1.jar",
+        "url": "https://mapadron115.github.io/Ritual-Archive-mod/minecraft/ritualarchive-0.1.0-neoforge-1.21.1.jar",
+        "sha256": "a353c625d0e30f5dc19335182c52f04f42a43af2183e9aac9c46bcdf511bd895",
+        "extraMods": [
+            {
+                "name": "Twilight Forest",
+                "fileName": "twilightforest-1.21.1-4.8.3345-universal.jar",
+                "url": "https://edge.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar",
+                "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
+                "page": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest"
+            },
+            {
+                "name": "Simply Swords",
+                "fileName": "simplyswords-neoforge-1.70.2-1.21.1.jar",
+                "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar",
+                "sha256": "5e75bd66ea489079d60c9c1ed98762550fbc0bee88cd7af399f17bbeb56608c3",
+                "page": "https://modrinth.com/mod/simply-swords"
+            },
+            {
+                "name": "Mowzie's Mobs",
+                "fileName": "mowziesmobs-1.21.1-1.8.2.jar",
+                "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/xgAXTl17/mowziesmobs-1.21.1-1.8.2.jar",
+                "sha256": "b8e7e39fb6430326de7fbb193db56588ee8bd04d0054527924fe588f37131e4f",
+                "page": "https://modrinth.com/mod/mowzies-mobs"
+            },
+            {
+                "name": "GeckoLib",
+                "fileName": "geckolib-neoforge-1.21.1-4.9.3.jar",
+                "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/Grwn5rUB/geckolib-neoforge-1.21.1-4.9.3.jar",
+                "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47",
+                "page": "https://modrinth.com/mod/geckolib"
+            },
+            {
+                "name": "Architectury API",
+                "fileName": "architectury-13.0.11-neoforge.jar",
+                "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar",
+                "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+                "page": "https://modrinth.com/mod/architectury-api"
+            },
+            {
+                "name": "Fzzy Config",
+                "fileName": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+                "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+                "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
+                "page": "https://modrinth.com/mod/fzzy-config"
+            },
+            {
+                "name": "Simply Tooltips",
+                "fileName": "SimplyTooltips-neoforge-0.1.5.jar",
+                "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar",
+                "sha256": "fdac367da1c5243ac5225f00f831b786817452ee9fa6a7f4acd99ec819b0f2b7",
+                "page": "https://modrinth.com/mod/simply-tooltips"
+            },
+            {
+                "name": "Kotlin for Forge",
+                "fileName": "kotlinforforge-5.12.0-all.jar",
+                "url": "https://edge.forgecdn.net/files/8335/665/kotlinforforge-5.12.0-all.jar",
+                "sha256": "095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46",
+                "page": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge"
+            },
+            {
+                "name": "Just Enough Items",
+                "fileName": "jei-1.21.1-neoforge-19.76.1.484.jar",
+                "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+                "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+                "page": "https://modrinth.com/mod/jei"
+            },
+            {
+                "name": "Accessories",
+                "fileName": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
+                "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/dy9BbDEy/accessories-neoforge-1.1.0-beta.54%2B1.21.1.jar",
+                "sha256": "cbecac21acbaf323349afa263b22cda67c3e836f928f6cf3f951ba460c196d15",
+                "page": "https://modrinth.com/mod/accessories"
+            },
+            {
+                "name": "The Aether",
+                "fileName": "aether-1.21.1-1.5.10-neoforge.jar",
+                "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar",
+                "sha256": "a999a9265eb550a46a0f8eedfee7c3c75371d7f6cf34b7c09ff800e48633e9f8",
+                "page": "https://modrinth.com/mod/aether"
+            },
+            {
+                "name": "Better Combat",
+                "fileName": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+                "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/VhIOvcXP/bettercombat-neoforge-2.4.0%2B1.21.1.jar",
+                "sha256": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a",
+                "page": "https://modrinth.com/mod/better-combat"
+            },
+            {
+                "name": "Cumulus",
+                "fileName": "cumulus_menus-1.21.1-2.0.8-neoforge.jar",
+                "url": "https://cdn.modrinth.com/data/sq1f0DCq/versions/J49frL2W/cumulus_menus-1.21.1-2.0.8-neoforge.jar",
+                "sha256": "aa1d3ce66da67dd32bc85aea2a58e5e8a26da77f1bc7bff75252ed7d4fd6be0f",
+                "page": "https://modrinth.com/mod/cumulus"
+            },
+            {
+                "name": "Curios API",
+                "fileName": "curios-neoforge-9.6.1+1.21.1.jar",
+                "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+                "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+                "page": "https://modrinth.com/mod/curios"
+            },
+            {
+                "name": "Deeper and Darker",
+                "fileName": "deeperdarker-neoforge-1.21.1-1.4.1.jar",
+                "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+                "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af",
+                "page": "https://modrinth.com/mod/deeperdarker"
+            },
+            {
+                "name": "Forge Config API Port",
+                "fileName": "ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+                "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/tWlsPKJI/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+                "sha256": "1fffe12e3e8343ef52d306ee29f7d6f6724d47a185a375c4a3c75aab3894c68d",
+                "page": "https://modrinth.com/mod/forge-config-api-port"
+            },
+            {
+                "name": "Iron's Lib",
+                "fileName": "irons_lib-1.21.1-2.4.0.jar",
+                "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/26w23ufT/irons_lib-1.21.1-2.4.0.jar",
+                "sha256": "bb283384114f1f872b982b2abceed073e69eb345451af2b14a966a532662a3cd",
+                "page": "https://modrinth.com/mod/irons-lib"
+            },
+            {
+                "name": "Iron's Spells 'n Spellbooks",
+                "fileName": "irons_spellbooks-1.21.1-3.16.4.jar",
+                "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/Gzh2DpBL/irons_spellbooks-1.21.1-3.16.4.jar",
+                "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd",
+                "page": "https://modrinth.com/mod/irons-spells-n-spellbooks"
+            },
+            {
+                "name": "Just Enough Resources",
+                "fileName": "JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+                "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/pTW8XhMJ/JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+                "sha256": "5f7073a3412817bad8bd035318d7d192e8d1d33d96d4ae18f00ecacad02f1f35",
+                "page": "https://modrinth.com/mod/just-enough-resources-jer"
+            },
+            {
+                "name": "L_Ender's Cataclysm",
+                "fileName": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+                "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar",
+                "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875",
+                "page": "https://modrinth.com/mod/l_enders-cataclysm"
+            },
+            {
+                "name": "Lionfish-API",
+                "fileName": "lionfishapi-3.1.jar",
+                "url": "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar",
+                "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6",
+                "page": "https://modrinth.com/mod/lionfish-api"
+            },
+            {
+                "name": "Mutant Monsters",
+                "fileName": "MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+                "url": "https://cdn.modrinth.com/data/derP0ten/versions/dauEcrnZ/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+                "sha256": "1e20340a6642dcd6e43399292825f8cd84a079e0b917e36cf7341e787b626a4f",
+                "page": "https://modrinth.com/mod/mutant-monsters"
+            },
+            {
+                "name": "owo-lib",
+                "fileName": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+                "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+                "sha256": "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256",
+                "page": "https://modrinth.com/mod/owo-lib"
+            },
+            {
+                "name": "Puzzles Lib",
+                "fileName": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+                "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+                "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2",
+                "page": "https://modrinth.com/mod/puzzles-lib"
+            },
+            {
+                "name": "The Undergarden",
+                "fileName": "The_Undergarden-1.21.1-0.9.6.jar",
+                "url": "https://cdn.modrinth.com/data/Ejfl5qDL/versions/sY4KZ9q3/The_Undergarden-1.21.1-0.9.6.jar",
+                "sha256": "49e3db6ce2cf6864e9d45f0633de95bc3ef72cbd5ebffee493fca7198d30ccb0",
+                "page": "https://modrinth.com/mod/the-undergarden"
+            },
+            {
+                "name": "Player Animation Library",
+                "fileName": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+                "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+                "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+                "page": "https://modrinth.com/mod/playeranimator"
+            }
+        ],
+        "neoforge": {
+            "version": "21.1.265",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-installer.jar",
+            "sha256": "a547ccc30a80a675d1c61d04b55d10c45c39a86971e09731482c50a24399d1a2"
+        },
+        "java": {
+            "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_windows_hotspot_21.0.13_9.zip",
+            "sha256": "2332c0b4cff6bed722da3567c91d5e47568bcba863fa4945d0a8d6fc76158628"
+        },
+        "javaLinux": {
+            "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_linux_hotspot_21.0.13_9.tar.gz",
+            "sha256": "a535a1df9c6284d9618872984e026ae0352d1f7e9e0605425c0e6114f47351dd"
+        }
+    },
+    "terraria": {
+        "version": "0.4.1",
+        "url": "https://github.com/mapadron115/Ritual-Archive-mod/releases/download/v0.4.1/JJKTechniques.tmod",
+        "sha256": "725e9e67f809185188e8bd737de33354ea3499d396e3792cee74efa03da352b7",
+        "workshopId": ""
+    }
 }
