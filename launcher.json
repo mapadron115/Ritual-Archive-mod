@@ -1,14 +1,14 @@
 {
-    "launcherVersion": "0.3",
+    "launcherVersion": "0.4",
     "launcherUrl": "https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher.exe",
-    "linuxLauncherVersion": "0.1",
+    "linuxLauncherVersion": "0.2",
     "linuxLauncherUrl": "https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher-linux-x64",
     "minecraft": {
-        "version": "0.1.0+e07079f7",
+        "version": "0.1.0+6266026b",
         "server": "209.192.186.247:25678",
         "fileName": "ritualarchive-0.1.0-neoforge-1.21.1.jar",
         "url": "https://mapadron115.github.io/Ritual-Archive-mod/minecraft/ritualarchive-0.1.0-neoforge-1.21.1.jar",
-        "sha256": "a353c625d0e30f5dc19335182c52f04f42a43af2183e9aac9c46bcdf511bd895",
+        "sha256": "0f89d88196fb900e08e8265b71e875687bb673052191eaf795c7356f9e7b10ce",
         "extraMods": [
             {
                 "name": "Twilight Forest",
@@ -226,5 +226,11 @@
         "url": "https://github.com/mapadron115/Ritual-Archive-mod/releases/download/v0.4.1/JJKTechniques.tmod",
         "sha256": "725e9e67f809185188e8bd737de33354ea3499d396e3792cee74efa03da352b7",
         "workshopId": ""
+    },
+    "gauntlet": {
+        "version": "1",
+        "url": "https://mapadron115.github.io/Ritual-Archive-mod/minecraft/ritual-archive-gauntlet.zip",
+        "sha256": "3fa80c5e35577f3f0508bcb2c9e6872a23565169c4ed5199f5e9d7f9b68e29db",
+        "size": 107056
     }
 }
