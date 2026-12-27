@@ -3,43 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="How to install the Ritual Archive mod for Minecraft 1.21.1 with NeoForge, on a client or a server. The mod is in testing.">
+<meta name="description" content="Ritual Archive 0.3.1 for Minecraft 1.21.1. Get the Windows or Linux launcher, the standalone JAR and installation instructions.">
 <title>Download and Install · Ritual Archive for Minecraft</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=65721340">
 </head>
-<body>
+<body class="reference">
+<a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="shell nav">
   <a class="brand" href="index.html"><span class="brand-mark" lang="ja">呪</span><span>Ritual Archive</span></a>
-  <nav class="navlinks" aria-label="Site"><a href="install.html" aria-current=page>Install</a><a href="start.html">Getting Started</a><a href="rules.html">Field Guide</a><a href="awakening.html">Awakening</a><a href="scores.html">Scores</a><a href="classes.html">Classes</a><a href="feats.html">Feats</a><a href="techniques.html">Techniques</a></nav>
-  <span class="doc-tag">In testing · 0.1.0 · 6266026b</span>
+  <a class="doc-tag" href="install.html" aria-label="Install version 0.3.1">0.3.1</a>
+  <nav class="navlinks" aria-label="Site"><a href="install.html" aria-current=page>Install</a><a href="start.html">Start</a><a href="fieldwork.html">Fieldwork</a><a href="techniques.html">Techniques</a><a href="domains.html">Domains</a><a href="rules.html">Rules</a><a href="awakening.html">Awakening</a><a href="scores.html">Scores</a><a href="classes.html">Classes</a><a href="feats.html">Feats</a></nav>
 </div></header>
-<main>
+<main id="main">
 <section class="doc-head"><div class="shell">
-  
-  <p class="eyebrow"><span class="orn">❖</span> RA-MC-09 · Setup <span class="orn">❖</span></p>
-  <h1>Download and Install</h1>
-  <p class="lede">How to install Ritual Archive for Minecraft 1.21.1: Java, NeoForge, the mod, and a server if you want one.</p>
-  
+
+  <p class="eyebrow"><span class="orn">❖</span> Setup · Minecraft Java 1.21.1 <span class="orn">❖</span></p>
+  <h1>Download and install</h1>
+  <p class="lede">Play 0.3.1 in a separate Minecraft profile. Use the launcher for the full pack or add the mod to your own NeoForge profile.</p>
+
 </div></section>
-<div class="shell layout"><nav class="toc" aria-label="Contents"><p class="toc-title">❖ Contents</p><ol><li><a href="#get"><span class="n">I</span>Get the mod</a></li><li><a href="#java"><span class="n">II</span>Check Java</a></li><li><a href="#neoforge"><span class="n">III</span>Install NeoForge</a></li><li><a href="#mods"><span class="n">IV</span>Add the mod</a></li><li><a href="#server"><span class="n">V</span>Multiplayer and servers</a></li><li><a href="#checked"><span class="n">VI</span>How far this has been checked</a></li><li><a href="#credits"><span class="n">VII</span>Credits</a></li></ol></nav><div class="content"><div class="note red"><div class="note-head">In testing</div><div class="note-body"><p>Version 0.1.0, build <code>6266026b</code>. The owner has played the mod extensively, with other players, and the core systems work, Domain clashes among them. Much of the rest, the newest techniques and Domain insides among them, builds but has not been playtested, and some effects are stand-ins until their art arrives. Nothing here is final or balanced.</p></div></div><section class="sec" id="get"><div class="sec-head"><span class="sec-kicker">Section I</span><h2>Get the mod</h2><p class="deck">One file, and nothing else to download with it.</p></div><div class="sec-body">
-<div class="note"><div class="note-head">The easy way, on Windows</div><div class="note-body"><p><a href="https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher.exe"><b>Download the Ritual Archive launcher</b></a> (under 1 MB). It's a test version. You need to own Minecraft: Java Edition. It never asks for your password: you sign in to Minecraft's own launcher, as usual.</p>
+<div class="shell"><section class="download" id="downloads" aria-label="Downloads">
+<div class="download-main">
+<p class="rubric">Ritual Archive · 0.3.1 · Playtest</p>
+<h2>Choose your install</h2>
+<p>Already have the launcher? Close Minecraft and its launcher, reopen Ritual Archive and choose <b>Update</b> on the Minecraft row. If it says <b>Play</b>, check the version in Minecraft’s Mods menu.</p>
+<div class="actions"><a class="seal" href="https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher.exe" download>Windows launcher</a>
+<a class="outline" href="https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher-linux-x64" download>Linux x64 launcher</a></div>
+<p class="muted">The launchers use the same Minecraft release. <a href="#get">Follow the launcher steps</a></p>
+</div>
+<div class="download-file"><p class="rubric">Manual install</p><h2>Mod JAR only</h2>
+<p>Java 21 · Minecraft 1.21.1<br>NeoForge 21.1.265</p>
+<a class="jar" href="ritualarchive-0.3.1-neoforge-1.21.1.jar" download>Download 0.3.1 JAR ↓</a>
+<p class="muted">20.0 MB · <a href="#mods">Where to put it</a></p>
+<details><summary>File and SHA-256</summary><p><code>ritualarchive-0.3.1-neoforge-1.21.1.jar</code></p><code class="digest">6572134061af77ef78041e51707180d17fc35228fe2643d05a48f68f98618fe5</code></details></div>
+</section>
+<div class="note red"><div class="note-head">Before opening a world</div><div class="note-body"><p>Back up your world before updating. Start with a fresh Survival world or a copy of an existing save. For multiplayer, confirm the server and every player use the same build.</p><p>For a manual update, move any older Ritual Archive JAR out of that profile’s <code>mods</code> folder. Leave only one copy. Your existing key bindings may differ from <a href="start.html#keys">the new defaults</a>.</p></div></div></div><div class="shell layout"><nav class="toc" aria-label="Contents"><p class="toc-title">❖ Contents</p><ol><li><a href="#get"><span class="n">I</span>Using the launcher</a></li><li><a href="#java"><span class="n">II</span>Check Java</a></li><li><a href="#neoforge"><span class="n">III</span>Install NeoForge</a></li><li><a href="#mods"><span class="n">IV</span>Add the mod</a></li><li><a href="#server"><span class="n">V</span>Multiplayer and servers</a></li><li><a href="#checked"><span class="n">VI</span>If something goes wrong</a></li><li><a href="#credits"><span class="n">VII</span>Credits</a></li></ol></nav><div class="content"><section class="sec" id="get"><div class="sec-head"><span class="sec-kicker">Section I</span><h2>Using the launcher</h2><p class="deck">Windows or Linux x64, including Steam Deck in desktop mode.</p></div><div class="sec-body">
 <ol>
-<li>Open the Minecraft Launcher, sign in, and close it. It has to be closed for the next steps.</li>
-<li>Run the file you downloaded. Your browser may warn about it first; choose to keep it. Windows may then say "Windows protected your PC", because the launcher isn't signed: choose <b>More info</b>, then <b>Run anyway</b>.</li>
-<li>On the Minecraft row, press <b>Install</b>. It downloads Java for this step only, NeoForge and the mod, which takes a minute or more.</li>
-<li>When the button says <b>Play</b>, press it. The Minecraft Launcher opens.</li>
-<li>In the Minecraft Launcher, choose <b>Ritual Archive</b> next to its Play button, then press Play.</li>
+<li>Use an account that owns Minecraft Java Edition. Sign in to the official Minecraft Launcher once, then close it and the game.</li>
+<li>Open the <a href="#downloads">Ritual Archive launcher</a> for your platform. On Linux, enable execution in the downloaded file’s permissions. The launcher does not ask for your Minecraft password.</li>
+<li>Choose <b>Install</b> or <b>Update</b> on the Minecraft row. The launcher sets up a separate profile, installs NeoForge and checks the mod and its 28 companion files.</li>
+<li>Press <b>Play</b>. In the Minecraft Launcher choose the <b>Ritual Archive</b> installation next to Play and start it. Look for <b>Ritual Archive 0.3.1</b> under Mods.</li>
 </ol>
-<p>If something goes wrong, the launcher says what happened. Press <b>Copy details</b> and send that to whoever is helping you; it may show folder names from your computer. To play with a friend, use <b>Play together</b>: it shows your address and tests theirs. Everyone needs the same version of the mod. The steps below are for doing it by hand.</p></div></div>
-<div class="note"><div class="note-head">On Linux (and the Steam Deck)</div><div class="note-body"><p><a href="https://mapadron115.github.io/Ritual-Archive-mod/RitualArchiveLauncher-linux-x64"><b>Download the Linux launcher</b></a> (about 45 MB, one file with nothing else to install). It works with Minecraft's own Linux launcher or the Flathub one, and with Steam for Terraria. <b>It has never been run on a real Linux computer yet,</b> so tell the owner what happens.</p>
-<ol>
-<li>Open the Minecraft Launcher, sign in, and close it.</li>
-<li>Let the file run: right-click it, open <b>Properties</b>, and turn on <b>Allow executing file as program</b>. Or, in a terminal, run <code>chmod +x RitualArchiveLauncher-linux-x64</code>.</li>
-<li>Open it, and follow the same steps as on Windows: <b>Install</b>, then <b>Play</b>, then choose <b>Ritual Archive</b> in the Minecraft Launcher.</li>
-</ol></div></div>
-<div class="note"><div class="note-head">Download</div><div class="note-body"><p><a href="ritualarchive-0.1.0-neoforge-1.21.1.jar"><b>Download Ritual Archive 0.1.0</b></a> (about 94 MB). This is a test build, not a finished release.</p></div></div>
-<div class="table-wrap"><table class="rtable "><thead><tr><th>What</th><th>Details</th></tr></thead><tbody><tr><td>The file</td><td data-l="Details"><code>ritualarchive-0.1.0-neoforge-1.21.1.jar</code>, about 94 MB</td></tr><tr><td>Updating</td><td data-l="Details">A newer build has the same file name, so it replaces the old jar. Every player and the server need the same one. Keys you already have saved don't change when a build moves a default: Reset Keys, under Options, Controls, Key Binds, gets the new ones, and it resets every key you've changed.</td></tr><tr><td>Minecraft</td><td data-l="Details">1.21.1, exactly</td></tr><tr><td>NeoForge</td><td data-l="Details">21.1.265 or newer, for Minecraft 1.21.1</td></tr><tr><td>Java</td><td data-l="Details">21, 64-bit</td></tr><tr><td>Other mods</td><td data-l="Details">None. The only dependencies it declares are NeoForge and Minecraft.</td></tr></tbody></table></div>
-</div></section><section class="sec" id="java"><div class="sec-head"><span class="sec-kicker">Section II</span><h2>Check Java</h2><p class="deck">NeoForge's installer needs Java, and you install that yourself.</p></div><div class="sec-body">
+<p>Next, <a href="start.html#first">awaken your character</a> and <a href="fieldwork.html#camp">build a camp</a>. If an install fails, keep the error details and check for personal information before sharing them.</p>
+<p>The remaining setup steps cover a manual installation. The standalone mod requires Minecraft 1.21.1, NeoForge and 64-bit Java 21. Companion mods depend on the pack or server.</p>
+</div></section><section class="sec" id="java"><div class="sec-head"><span class="sec-kicker">Section II</span><h2>Check Java</h2><p class="deck">For a manual install, use a 64-bit Java 21 runtime.</p></div><div class="sec-body">
 <ol>
 <li>Open a terminal and run <code>java -version</code>.</li>
 <li>If you get an error, or the first number isn't 21, install 64-bit Java 21. On Windows and macOS, <a href="https://adoptium.net/temurin/releases/?version=21">Adoptium</a> has an installer. <a href="https://docs.neoforged.net/user/docs">NeoForge's guide</a> covers Linux too.</li>
@@ -47,7 +54,7 @@
 </div></section><section class="sec" id="neoforge"><div class="sec-head"><span class="sec-kicker">Section III</span><h2>Install NeoForge</h2><p class="deck">For the official Minecraft launcher. Other launchers have <a href="https://docs.neoforged.net/user/docs/launchers">their own steps</a>.</p></div><div class="sec-body">
 <ol>
 <li>Close the Minecraft Launcher.</li>
-<li><a href="https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-installer.jar"><b>Download the NeoForge 21.1.265 installer</b></a>. Use this link rather than the button on neoforged.net: that page starts on a much newer version, for a different Minecraft, and the mod won't run on it.</li>
+<li><a href="https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-installer.jar"><b>Download the NeoForge 21.1.265 installer</b></a> for Minecraft 1.21.1.</li>
 <li>Open the file you downloaded. Make sure <b>Install client</b> is selected, then click <b>Proceed</b>.</li>
 <li>Open the Minecraft Launcher. A NeoForge option should now be there. If it isn't, go to <b>Installations</b> and tick <b>Modded</b>.</li>
 </ol>
@@ -61,21 +68,14 @@
 </div></section><section class="sec" id="mods"><div class="sec-head"><span class="sec-kicker">Section IV</span><h2>Add the mod</h2><p class="deck">It goes in the mods folder of that profile.</p></div><div class="sec-body">
 <ol>
 <li>Start the NeoForge profile. On the title screen, click <b>Mods</b>, then <b>Open Mods Folder</b>. That opens the right folder, wherever it is on your computer.</li>
-<li>Put <code>ritualarchive-0.1.0-neoforge-1.21.1.jar</code> in that folder. Leave it as a <code>.jar</code>, and don't unzip it. Windows can hide file extensions, so a renamed file can end up as <code>.jar.jar</code> without showing it. The name should end in one <code>.jar</code>.</li>
-<li>Close the game, start the profile again and join a world. <b>The Awakening opens by itself</b> when you first join, which tells you the mod is running. <a href="start.html#first">Your first session</a> carries on from there.</li>
+<li>Close the game. Move any previous Ritual Archive JAR out of the folder and put <a href="ritualarchive-0.3.1-neoforge-1.21.1.jar" download><code>ritualarchive-0.3.1-neoforge-1.21.1.jar</code></a> in its place. Leave it as a <code>.jar</code>, and don't unzip it. Windows can hide file extensions, so a renamed file can end up as <code>.jar.jar</code> without showing it. The name should end in one <code>.jar</code>.</li>
+<li>Start that profile and create a fresh world. <b>The Awakening opens by itself</b> when you first join, which tells you the mod is running. <a href="start.html#first">Your first session</a> carries on from there.</li>
 </ol>
 </div></section><section class="sec" id="server"><div class="sec-head"><span class="sec-kicker">Section V</span><h2>Multiplayer and servers</h2><p class="deck">The server and every player need the mod.</p></div><div class="sec-body">
-<p><b>The mod's official server is <code>209.192.186.247:25678</code>.</b> Install the mod as above, then in Minecraft choose Multiplayer, Add Server, and paste that in. The launcher shows it too, with a Copy link.</p>
-<p><b>The official server also runs three other mods, with the libraries they need.</b> Every player needs exactly these versions, or the server turns them away on joining. The launcher's Install and Update buttons fetch all of them from their official pages and check each one, so with the launcher there's nothing more to do. Installing by hand? Put these in the same mods folder as ours:</p>
-<ul>
-<li><a href="https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest">Twilight Forest</a> 4.8.3345 (<code>twilightforest-1.21.1-4.8.3345-universal.jar</code>)</li>
-<li><a href="https://modrinth.com/mod/simply-swords">Simply Swords</a> 1.70.2 (<code>simplyswords-neoforge-1.70.2-1.21.1.jar</code>)</li>
-<li><a href="https://modrinth.com/mod/mowzies-mobs">Mowzie's Mobs</a> 1.8.2 (<code>mowziesmobs-1.21.1-1.8.2.jar</code>)</li>
-<li>Libraries: <a href="https://modrinth.com/mod/geckolib">GeckoLib</a> 4.9.3, <a href="https://modrinth.com/mod/architectury-api">Architectury API</a> 13.0.11, <a href="https://modrinth.com/mod/fzzy-config">Fzzy Config</a> 0.7.7+fix1, <a href="https://modrinth.com/mod/simply-tooltips">Simply Tooltips</a> 0.1.5 and <a href="https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge">Kotlin for Forge</a> 5.12.0, all for NeoForge 1.21.1.</li>
-</ul>
-<p><b>One helper, not needed to join:</b> <a href="https://modrinth.com/mod/jei">Just Enough Items</a> 19.44.0.401 (<code>jei-1.21.1-neoforge-19.44.0.401.jar</code>), the item and recipe list beside your inventory. It runs on your own game only, so the server doesn't need it. The launcher installs it with the rest.</p>
-<p>These mods belong to their own authors. We don't host their files; the launcher downloads them from CurseForge and Modrinth.</p>
-<p>Players install it as above. To set up a dedicated server of your own:</p>
+<p>The official server address is <code>209.192.186.247:25678</code>. Copy it from the launcher or enter it in Minecraft under Multiplayer → Add Server. Confirm the server is on 0.3.1 before joining. A launcher update does not update the server.</p>
+<p>For the same pack as the launcher, use the files below. These downloads belong to their respective authors. Some are client-side helpers. Follow each mod’s instructions when setting up a dedicated server.</p>
+<details class="companion"><summary>View the 28 launcher companions</summary><div class="table-wrap"><table class="rtable cards"><thead><tr><th>Mod and source</th><th>Expected filename</th></tr></thead><tbody><tr><td><a href="https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest">Twilight Forest</a></td><td data-l="Expected filename"><code>twilightforest-1.21.1-4.8.3345-universal.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/simply-swords">Simply Swords</a></td><td data-l="Expected filename"><code>simplyswords-neoforge-1.70.2-1.21.1.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/mowzies-mobs">Mowzie&#x27;s Mobs</a></td><td data-l="Expected filename"><code>mowziesmobs-1.21.1-1.8.2.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/geckolib">GeckoLib</a></td><td data-l="Expected filename"><code>geckolib-neoforge-1.21.1-4.9.3.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/architectury-api">Architectury API</a></td><td data-l="Expected filename"><code>architectury-13.0.11-neoforge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/fzzy-config">Fzzy Config</a></td><td data-l="Expected filename"><code>fzzy_config-0.7.7+fix1+1.21+neoforge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/simply-tooltips">Simply Tooltips</a></td><td data-l="Expected filename"><code>SimplyTooltips-neoforge-0.1.5.jar</code></td></tr><tr><td><a href="https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge">Kotlin for Forge</a></td><td data-l="Expected filename"><code>kotlinforforge-5.12.0-all.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/jei">Just Enough Items</a></td><td data-l="Expected filename"><code>jei-1.21.1-neoforge-19.76.1.484.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/accessories">Accessories</a></td><td data-l="Expected filename"><code>accessories-neoforge-1.1.0-beta.54+1.21.1.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/aether">The Aether</a></td><td data-l="Expected filename"><code>aether-1.21.1-1.5.10-neoforge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/better-combat">Better Combat</a></td><td data-l="Expected filename"><code>bettercombat-neoforge-2.4.0+1.21.1.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/cumulus">Cumulus</a></td><td data-l="Expected filename"><code>cumulus_menus-1.21.1-2.0.8-neoforge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/curios">Curios API</a></td><td data-l="Expected filename"><code>curios-neoforge-9.6.1+1.21.1.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/deeperdarker">Deeper and Darker</a></td><td data-l="Expected filename"><code>deeperdarker-neoforge-1.21.1-1.4.1.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/forge-config-api-port">Forge Config API Port</a></td><td data-l="Expected filename"><code>ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/irons-lib">Iron&#x27;s Lib</a></td><td data-l="Expected filename"><code>irons_lib-1.21.1-2.4.0.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/irons-spells-n-spellbooks">Iron&#x27;s Spells &#x27;n Spellbooks</a></td><td data-l="Expected filename"><code>irons_spellbooks-1.21.1-3.16.4.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/just-enough-resources-jer">Just Enough Resources</a></td><td data-l="Expected filename"><code>JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/l_enders-cataclysm">L_Ender&#x27;s Cataclysm</a></td><td data-l="Expected filename"><code>L_Ender&#x27;s Cataclysm 1.21.1-3.33.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/lionfish-api">Lionfish-API</a></td><td data-l="Expected filename"><code>lionfishapi-3.1.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/mutant-monsters">Mutant Monsters</a></td><td data-l="Expected filename"><code>MutantMonsters-v21.1.1-1.21.1-NeoForge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/owo-lib">owo-lib</a></td><td data-l="Expected filename"><code>owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/puzzles-lib">Puzzles Lib</a></td><td data-l="Expected filename"><code>puzzleslib-v21.1.66-mc1.21.1+neoforge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/the-undergarden">The Undergarden</a></td><td data-l="Expected filename"><code>The_Undergarden-1.21.1-0.9.6.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/playeranimator">Player Animation Library</a></td><td data-l="Expected filename"><code>player-animation-lib-forge-2.0.4+1.21.1.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/cloth-config">Cloth Config API</a></td><td data-l="Expected filename"><code>cloth-config-15.0.140-neoforge.jar</code></td></tr><tr><td><a href="https://modrinth.com/mod/mezzconfig">MezzConfig</a></td><td data-l="Expected filename"><code>mezz_config-1.21.1-neoforge-0.7.1-standalone.jar</code></td></tr></tbody></table></div></details>
+<h3>Hosting a server</h3>
 <ol>
 <li>Download the same NeoForge installer into the folder you want the server in.</li>
 <li>In a terminal in that folder, run <code>java -jar neoforge-21.1.265-installer.jar --installServer</code>. Use the name of the file you downloaded, if it's a newer version.</li>
@@ -83,23 +83,26 @@
 <li>Open <code>eula.txt</code> and change <code>eula=false</code> to <code>eula=true</code>. This means you agree to the Minecraft EULA.</li>
 <li>Start the server again, then stop it. This makes the <code>mods</code> folder and <code>server.properties</code>.</li>
 <li>Open <code>server.properties</code> and change <code>allow-flight=false</code> to <code>allow-flight=true</code>. Many techniques let you fly, and without this the server kicks anyone flying with them.</li>
-<li>Put the same <code>ritualarchive-0.1.0-neoforge-1.21.1.jar</code> in the server's <code>mods</code> folder and start it.</li>
+<li>Put the same <code>ritualarchive-0.3.1-neoforge-1.21.1.jar</code> in the server's <code>mods</code> folder and start it.</li>
 </ol>
 <p>On a rented server, set <code>allow-flight=true</code> in the host's settings or its <code>server.properties</code>, then restart it.</p>
 <p>Its settings are listed under <a href="start.html#config">Server settings</a>.</p>
-</div></section><section class="sec" id="checked"><div class="sec-head"><span class="sec-kicker">Section VI</span><h2>How far this has been checked</h2></div><div class="sec-body">
-<p><b>This guide has been followed on a real install, and it worked.</b> A few steps have been reworded since, so tell the owner if one doesn't match what you see. The owner has played the mod extensively, with other players on the same network and on different networks, and Domain clashes work. This page describes build <code>6266026b</code>, the jar linked above, built from the mod's code in a clean copy. Not every technique has been played. The last automatic crash test with a game window came out with no errors on this build, <code>6266026b</code>, on 10 December 2026. It checks that nothing breaks, not what you see. The launcher has run a real install into test folders, and no person has used it yet. The NeoForge steps follow its own guides for the <a href="https://docs.neoforged.net/user/docs/client">client</a> and the <a href="https://docs.neoforged.net/user/docs/server">server</a>, as they read on 5 November 2026. That the server and every player need the mod comes from reading the mod's code.</p>
-<p><b>This build adds two dimensions</b> (Hide and Seek's mansion and the Domains' space), so a server needs this jar before anyone joins, and every player needs the same one. The launcher's Update fetches it.</p>
-<p><b>Known problems:</b> in rare cases, <code>/stop</code> on a server may never finish. It's been seen only in an automated test, never reported from a real server, and its cause isn't known. Flight from a technique could get stuck in builds before 6 November; that was fixed then, though not checked again since. A character still stuck with it keeps it until you run <code>/gamemode creative</code> and then <code>/gamemode survival</code>.</p>
-<p>If NeoForge itself gives you trouble, it has a <a href="https://docs.neoforged.net/user/docs/faq">troubleshooting page</a>.</p>
+</div></section><section class="sec" id="checked"><div class="sec-head"><span class="sec-kicker">Section VI</span><h2>If something goes wrong</h2></div><div class="sec-body">
+<ul>
+<li><b>Still on an older version?</b> Close the launcher and reopen it to fetch the <a href="https://mapadron115.github.io/Ritual-Archive-mod/launcher.json">current download list</a>. Check the selected profile, its Mods screen and whether an old JAR is still in its folder.</li>
+<li><b>Can’t join?</b> Check the host’s exact mod version, NeoForge version and pack before changing a save. Keep backups. Custom dimensions and gameplay data can differ across builds.</li>
+<li><b>Mod key conflicts?</b> Open the Archive and choose <b>Edit or practice controls</b>. Check bindings individually before resetting anything.</li>
+</ul>
+<p>Playtest 0.3.1 has had automated client and dedicated-server testing. Long-running worlds, latency and other mod combinations still need playtesting. See the <a href="fieldwork.html#testing">testing notes</a> and <a href="https://docs.neoforged.net/user/docs/faq">NeoForge troubleshooting</a>.</p>
 </div></section><section class="sec" id="credits"><div class="sec-head"><span class="sec-kicker">Section VII</span><h2>Credits</h2></div><div class="sec-body">
 <p>Most of the mod's art is made for it. Gojo the Eccentric and Yaga the Mentor wear skins by <b>strawbrysage</b> on Planet Minecraft, used with their permission: <a href="https://www.planetminecraft.com/skin/satoru-gojo-jujutsu-kaisen-6411526/">Satoru Gojo</a> and <a href="https://www.planetminecraft.com/skin/masamichi-yaga-jujutsu-kaisen-6432571/">Masamichi Yaga</a>.</p>
 </div></section></div></div>
 </main>
 <footer class="footer"><div class="shell">
-  <p>Ritual Archive for Minecraft, by mapadron115. Fan project: non-commercial, not affiliated with or endorsed by the rights holders of any referenced work.</p>
+  <p><a href="index.html">Ritual Archive for Minecraft</a> by mapadron115 · <a href="install.html">Install 0.3.1</a> · <a href="fieldwork.html">Playtest guide</a> · <a href="install.html#credits">Credits</a></p>
+  <p>This non-commercial fan project is independent of the rights holders of the works it references.</p>
   <p>Content relating to the SCP Foundation is licensed under Creative Commons Attribution-ShareAlike 3.0 and originates from https://scpwiki.com/ and its authors. The techniques drawn from it are released under CC BY-SA 3.0 too, and each one's page credits its article and author.</p>
-  <p>This site describes build <code>6266026b</code> (version 0.1.0), the jar on its install page. Numbers are read from that build's source with the default server settings. The mod is in testing, and they will change. Most of it builds but hasn't been playtested yet. A technique's page shows what the book prints, not how the art plays.</p>
+  <p>Playtest 0.3.1 · SHA-256 prefix <code>65721340</code> · Minecraft Java 1.21.1 · NeoForge 21.1.265. The reference uses default server settings and the in-game book. Earlier recordings may show older controls or scenery.</p>
 </div></footer>
 
 </body>
